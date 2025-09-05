@@ -1,0 +1,23 @@
+body{
+    width:1200px;
+    margin:0 auto;
+    background-color:orangered;
+    text-align:center;
+}
+
+h1{
+    margin:15px;
+    color:darkred;
+    text-shadow: 4px 4px 4px red;
+    font: size 50px;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+img{
+    width:350px; /* OI */
+}
+
+img, button{
+display:block;
+margin:10px auto;
+}
